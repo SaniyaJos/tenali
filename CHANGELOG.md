@@ -19,9 +19,15 @@
 ---
 
 <!-- live-changelog:start -->
-### 📊 Total: 1148 commits · 192 active days · 23 unique authors
+### 📊 Total: 1149 commits · 193 active days · 23 unique authors
 
 > **📖 How to read this:** Each entry shows a clickable SHA, the author, and a one-line subject. Sub-bullets show the **exact files touched** with per-file `+additions −deletions`, the **total line stats**, and (when present) the **commit body** explaining what & why.
+
+#### 📅 2026-12-31  <sub>(1 commit)</sub>
+
+- 📌 [`6aa46d2c`](https://github.com/SaniyaJos/tenali/commit/6aa46d2ca38f1d3b087a30ab0c7191028a53602f) — **github-actions[bot]** — 🤖 docs(contributors): refresh contributor stats
+    - 📁 **3 files:** `CHANGELOG.md` `+5 −2`, `CONTRIBUTORS.md` `+5 −5`, `README.md` `+4 −4`
+    - 📊 **`+14 −11`** · 3 files
 
 #### 📅 2026-12-30  <sub>(2 commits)</sub>
 
